@@ -16,6 +16,8 @@
 
 This project implements a **real-time rope pulling game simulation** featuring two teams of 4 players each competing in a virtual tug-of-war. The application demonstrates advanced **Linux systems programming concepts** including process management, inter-process communication, signal handling, and real-time graphics visualization.
 
+<img width="683" height="199" alt="image" src="https://github.com/user-attachments/assets/fcfefc89-d462-41de-9b1c-dae57edef75e" />
+
 ### 🎮 Game Mechanics
 
 - **8 Players**: 4 vs 4 team competition (Team 1 vs Team 2)
