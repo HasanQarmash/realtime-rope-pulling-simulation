@@ -19,6 +19,7 @@ This project implements a **real-time rope pulling game simulation** featuring t
 <div align="center">
 <img width="683" height="199" alt="image" src="https://github.com/user-attachments/assets/fcfefc89-d462-41de-9b1c-dae57edef75e" />
 </div>
+
 ### 🎮 Game Mechanics
 
 - **8 Players**: 4 vs 4 team competition (Team 1 vs Team 2)
